@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "iWeb React",
-  "version": "3.3.1",
+  "version": "3.4.0",
   "description": "iWeb: Individualized Web Interface - React Edition.",
   "chrome_url_overrides": {
     "newtab": "index.html"
@@ -22,10 +22,13 @@
     "https://objects.githubusercontent.com/*",
     "https://release-assets.githubusercontent.com/*",
     "https://open.er-api.com/*",
-    "https://api.frankfurter.dev/*"
+    "https://api.frankfurter.dev/*",
+    "https://calendar.google.com/*",
+    "https://date.nager.at/*",
+    "https://api.bigdatacloud.net/*"
   ],
   "background": {
     "service_worker": "service-worker.js"
   },
-  "version_name": "v3.3.1"
+  "version_name": "v3.4"
 }
